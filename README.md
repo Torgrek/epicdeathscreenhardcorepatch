@@ -1,25 +1,18 @@
+# Epic Death Screen: Hardcore Patch (NeoForge)
 
-Installation information
-=======
+This is a technical patch for the original **Epic Death Screen** mod by **Litewer**. This patch enables the amazing cinematic death screen in **Hardcore mode**, which is not supported in the original version.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## Requirements
+* **NeoForge 1.21.1**
+* **Original Mod:** [Epic Death Screen](https://modrinth.com/mod/epic-death-screen) (Must be installed alongside this patch)
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## Features
+* **Hardcore Support:** Enables the animated death screen for Hardcore deaths.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+## Credits & License
+- This is a **derivative work** distributed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode.txt) license.
+- **Original Creator:** [Litewer](https://modrinth.com/user/Litewer)
+- **Original Mod:** [Epic Death Screen](https://modrinth.com/mod/epic-death-screen)
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+---
+*I have modified the original code/assets to enable this mod in hardcore mode.*

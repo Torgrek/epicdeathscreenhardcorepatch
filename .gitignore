@@ -5,6 +5,8 @@ build/
 !**/src/**/build/
 runs/
 libs/
+.github
+/github
 
 ### IntelliJ IDEA ###
 .idea/
